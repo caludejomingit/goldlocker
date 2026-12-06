@@ -1,14 +1,8 @@
 {
   "source": "https://keralagoldrates.com/today-22k-gold-rate-kerala/",
   "note": "Kerala state-wide gold rate. Kothamangalam-specific rates aren't separately published; jeweller making charges (not the base metal rate) are what vary by city.",
-  "fetchedAt": "2026-12-05T11:43:20.423Z",
+  "fetchedAt": "2026-12-06T11:40:15.128Z",
   "history": [
-    {
-      "date": "2026-11-05",
-      "rate18K": 10951,
-      "rate22K": 13385,
-      "rate24K": 14602
-    },
     {
       "date": "2026-11-06",
       "rate18K": 10759,
@@ -185,6 +179,12 @@
     },
     {
       "date": "2026-12-05",
+      "rate18K": 9900,
+      "rate22K": 12100,
+      "rate24K": 13200
+    },
+    {
+      "date": "2026-12-06",
       "rate18K": 9900,
       "rate22K": 12100,
       "rate24K": 13200
